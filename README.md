@@ -1,6 +1,6 @@
 <div align="center">
     <h2 align="center">gh-q</h2>
-    <small align="center">Explenable, Easy to use, ghq alternative</small>
+    <small align="center">An easy-to-use ghq alternative for the GitHub CLI</small>
 </div>
 
 <h3 align="center">
