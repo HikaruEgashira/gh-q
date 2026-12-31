@@ -2,7 +2,7 @@
 
 ## Quality record
 
-No workflow runs the checks. The required `Treewitness` check compares `.github/local-runs/quality` with the commit's tree, so any change to a tracked file needs a new record.
+The PR quality workflow runs the same checks on pull requests. The required `Treewitness` check compares `.github/local-runs/quality` with the commit's tree, so any change to a tracked file needs a new record.
 
 1. Commit the change, then run the checks on that clean checkout. They need `bash` 4 or later and [ShellCheck](https://www.shellcheck.net/).
 
