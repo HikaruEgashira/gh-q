@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# The checks behind .github/local-runs/quality. Run from anywhere in the checkout.
+# Checks run by the pull request workflow. Run from anywhere in the checkout.
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 
